@@ -1,0 +1,10 @@
+C:\Users\excer\OneDrive\デスクトップ\2026_02_03(Calculation)\LivingCostManagement\bin\Debug\LivingCostManagement.exe.config
+C:\Users\excer\OneDrive\デスクトップ\2026_02_03(Calculation)\LivingCostManagement\bin\Debug\LivingCostManagement.exe
+C:\Users\excer\OneDrive\デスクトップ\2026_02_03(Calculation)\LivingCostManagement\bin\Debug\LivingCostManagement.pdb
+C:\Users\excer\OneDrive\デスクトップ\2026_02_03(Calculation)\LivingCostManagement\obj\Debug\LivingCostManagement.csproj.AssemblyReference.cache
+C:\Users\excer\OneDrive\デスクトップ\2026_02_03(Calculation)\LivingCostManagement\obj\Debug\LivingCostManagement.Form1.resources
+C:\Users\excer\OneDrive\デスクトップ\2026_02_03(Calculation)\LivingCostManagement\obj\Debug\LivingCostManagement.Properties.Resources.resources
+C:\Users\excer\OneDrive\デスクトップ\2026_02_03(Calculation)\LivingCostManagement\obj\Debug\LivingCostManagement.csproj.GenerateResource.cache
+C:\Users\excer\OneDrive\デスクトップ\2026_02_03(Calculation)\LivingCostManagement\obj\Debug\LivingCostManagement.csproj.CoreCompileInputs.cache
+C:\Users\excer\OneDrive\デスクトップ\2026_02_03(Calculation)\LivingCostManagement\obj\Debug\LivingCostManagement.exe
+C:\Users\excer\OneDrive\デスクトップ\2026_02_03(Calculation)\LivingCostManagement\obj\Debug\LivingCostManagement.pdb
